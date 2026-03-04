@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Verificador de Billetes</title>
+<link rel="stylesheet" href="style.css">
+<script src="https://cdn.jsdelivr.net/npm/tesseract.js@4/dist/tesseract.min.js"></script>
+</head>
+<body>
+
+<div class="container">
+    <h1>Verificador de Billetes</h1>
+    <p>Billetes de 10, 20, 50 bolivianos - Serie B</p>
+
+    <div class="denominaciones">
+        <button class="btn-denom" data-valor="10">10 Bs</button>
+        <button class="btn-denom" data-valor="20">20 Bs</button>
+        <button class="btn-denom" data-valor="50">50 Bs</button>
+    </div>
+
+    <button id="btnScan" disabled>Escanear número de serie</button>
+
+    <div class="camera-wrapper">
+        <video id="video" autoplay playsinline></video>
+        <div class="overlay">
+            <div class="scanner-box"></div>
+        </div>
+    </div>
+
+    <canvas id="canvas"></canvas>
+
+    <div id="resultado"></div>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
